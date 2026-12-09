@@ -1,0 +1,85 @@
+{
+  "PeMSD3": {
+    "dtype": "<f8",
+    "channel_mean_train": [
+      181.3917449884982
+    ],
+    "channel_std_train": [
+      144.40833369909748
+    ],
+    "log_flow_mean_train": 4.73705521477964,
+    "log_flow_std_train": 1.1796325398723857,
+    "input_dimensions": [
+      358,
+      1
+    ]
+  },
+  "PeMSD4": {
+    "dtype": "<f8",
+    "channel_mean_train": [
+      207.23694919748934,
+      0.051333611737230465,
+      63.47098433958036
+    ],
+    "channel_std_train": [
+      156.48408692318793,
+      0.04788303874708933,
+      8.108710649466758
+    ],
+    "log_flow_mean_train": 4.897702253088403,
+    "log_flow_std_train": 1.1840546694236964,
+    "input_dimensions": [
+      307,
+      3
+    ]
+  },
+  "PeMSD7": {
+    "dtype": "<f8",
+    "channel_mean_train": [
+      309.52172420513136
+    ],
+    "channel_std_train": [
+      189.50701017435776
+    ],
+    "log_flow_mean_train": 5.430753926808953,
+    "log_flow_std_train": 0.9741171772498158,
+    "input_dimensions": [
+      883,
+      1
+    ]
+  },
+  "PeMSD8": {
+    "dtype": "<f8",
+    "channel_mean_train": [
+      229.64618311390265,
+      0.06428947062116594,
+      63.78818006126348
+    ],
+    "channel_std_train": [
+      145.64368009979003,
+      0.04462940340839291,
+      6.528343115157467
+    ],
+    "log_flow_mean_train": 5.13700803478384,
+    "log_flow_std_train": 0.9556647521824359,
+    "input_dimensions": [
+      170,
+      3
+    ]
+  },
+  "Seattle-Loop": {
+    "dtype": "<f8",
+    "channel_mean_train": [
+      56.85204393853205
+    ],
+    "channel_std_train": [
+      12.569079631601486
+    ],
+    "log_flow_mean_train": 4.0136011311104225,
+    "log_flow_std_train": 0.3573889264620157,
+    "input_dimensions": [
+      323,
+      1
+    ]
+  }
+}

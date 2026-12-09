@@ -1,0 +1,3 @@
+https://github.com/GestaltCogTeam/STID
+commit e8b313bc591bdd0101a1619962c9b503e75127c0
+Unmodified architecture source and license. Protocol adapter is separate.

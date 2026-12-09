@@ -1,0 +1,1455 @@
+{
+  "paper_variant": "log_enc_asym",
+  "jobs": [
+    {
+      "dataset": "PeMSD3",
+      "variant": "stid",
+      "seed": 20260924,
+      "selected_epoch": 171,
+      "best_path": "formal_runs/PeMSD3_stid_s20260924/best.pt",
+      "best_sha256": "48cc30e910875e47d9092d2d20194f87e9f0c7985deaa1d82ff49b7b3598c3b2",
+      "last_path": "formal_runs/PeMSD3_stid_s20260924/last.pt",
+      "last_sha256": "e742c836bc56e3aa224adaf1108a971615589dbb9b104ed18449bf996a153918"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "stid",
+      "seed": 20260925,
+      "selected_epoch": 123,
+      "best_path": "formal_runs/PeMSD3_stid_s20260925/best.pt",
+      "best_sha256": "912bd7d0053ead94cbd011114b72ffc57844083efa054c28fbd2cde0293b03d7",
+      "last_path": "formal_runs/PeMSD3_stid_s20260925/last.pt",
+      "last_sha256": "4a6d194b8dc9b54148708bd680db2dbe1478b9f9278deee6e3d9e421506dbed6"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "stid",
+      "seed": 20260926,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD3_stid_s20260926/best.pt",
+      "best_sha256": "bcfbbb2b4a6744397e796bbb22a95901d1583fb32332b33a84ef5ad71cdde1b2",
+      "last_path": "formal_runs/PeMSD3_stid_s20260926/last.pt",
+      "last_sha256": "7d89f404fcb2aa48a5417df911703ea696a90833dd63ed25d69350b48715a2cf"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "stid",
+      "seed": 20260927,
+      "selected_epoch": 159,
+      "best_path": "formal_runs/PeMSD3_stid_s20260927/best.pt",
+      "best_sha256": "0306b8fdac26f2a05145d1b35b1a04b2c016883afe1c59b8f6ca43dad5f1e1a4",
+      "last_path": "formal_runs/PeMSD3_stid_s20260927/last.pt",
+      "last_sha256": "77e192fb878cfb7e4ea61883681ae6e7bda8e546552da96d961ef42fbe0b42e3"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "stid",
+      "seed": 20260928,
+      "selected_epoch": 177,
+      "best_path": "formal_runs/PeMSD3_stid_s20260928/best.pt",
+      "best_sha256": "a563a1e48147ecc3c4df9a2032ea5a76f1cf3bd7db9e818aa52ab04aa38b7f8c",
+      "last_path": "formal_runs/PeMSD3_stid_s20260928/last.pt",
+      "last_sha256": "8d161fe0121e74a47c9af2cfb5f85f8620a96a2cfcfb94ae397644a1298236e6"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "ac",
+      "seed": 20260924,
+      "selected_epoch": 115,
+      "best_path": "formal_runs/PeMSD3_ac_s20260924/best.pt",
+      "best_sha256": "78fe522a9a1f4caa9044453d7309be157191e3c71aced2e1ba30a7e44b536580",
+      "last_path": "formal_runs/PeMSD3_ac_s20260924/last.pt",
+      "last_sha256": "e10b1ace907c3276a0e72823c2ec0f239290901a7c3e0a12e03739e0ae581e60"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "ac",
+      "seed": 20260925,
+      "selected_epoch": 166,
+      "best_path": "formal_runs/PeMSD3_ac_s20260925/best.pt",
+      "best_sha256": "a12562d2c3025c3d82cb2154b8b93c0a645a4a79cd7c12ed81065a66dbdd23ba",
+      "last_path": "formal_runs/PeMSD3_ac_s20260925/last.pt",
+      "last_sha256": "9d73541f663a6ced94deb3f7a0d7067802c5265fa6242623d09c8591a8508aa8"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "ac",
+      "seed": 20260926,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD3_ac_s20260926/best.pt",
+      "best_sha256": "a6645f6501ee52e7e636a27340fc32da801d455bb17b4dca3b2756e4052b64b2",
+      "last_path": "formal_runs/PeMSD3_ac_s20260926/last.pt",
+      "last_sha256": "8e59949cbdd6ef48b3616ab9c1f10ecfa1370c4bb42a1c3a4b85f305f5f2cd6f"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "ac",
+      "seed": 20260927,
+      "selected_epoch": 97,
+      "best_path": "formal_runs/PeMSD3_ac_s20260927/best.pt",
+      "best_sha256": "17b17b3b2882d0bf209764adc1338bdf78bc51658df3f348580677d72210eedc",
+      "last_path": "formal_runs/PeMSD3_ac_s20260927/last.pt",
+      "last_sha256": "dba038f09ba0cd48ce29bd6257cdeb7b3e472951d8a785b3b087931fd9facb06"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "ac",
+      "seed": 20260928,
+      "selected_epoch": 177,
+      "best_path": "formal_runs/PeMSD3_ac_s20260928/best.pt",
+      "best_sha256": "b4acb46a800f7ae4ec8e9ed0872045f5408009afe849aece3e0f3328bf3bcba0",
+      "last_path": "formal_runs/PeMSD3_ac_s20260928/last.pt",
+      "last_sha256": "900a03fab2132f168a1ef421e0c335a3f9e3c57362356dc2cce87312141af760"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "hasc",
+      "seed": 20260924,
+      "selected_epoch": 88,
+      "best_path": "formal_runs/PeMSD3_hasc_s20260924/best.pt",
+      "best_sha256": "9e59ad7155ace2f7ffe0ca397f26633bd5e6900da12a1eb9b22c70829c05eba1",
+      "last_path": "formal_runs/PeMSD3_hasc_s20260924/last.pt",
+      "last_sha256": "b580c9b1f8b0aa748d305523dc15bf9aef89e745dcf38a02a7c2a5e7d54ceebe"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "hasc",
+      "seed": 20260925,
+      "selected_epoch": 166,
+      "best_path": "formal_runs/PeMSD3_hasc_s20260925/best.pt",
+      "best_sha256": "1100aac202b5090faebfc569528d58e198ca74f9df9ba76d3f12e528f016789e",
+      "last_path": "formal_runs/PeMSD3_hasc_s20260925/last.pt",
+      "last_sha256": "d050def318e0d4413e1c7e3913ec394e2e2538b8d253e18d4de522eb53f2260d"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "hasc",
+      "seed": 20260926,
+      "selected_epoch": 120,
+      "best_path": "formal_runs/PeMSD3_hasc_s20260926/best.pt",
+      "best_sha256": "4571bc05ed4088936f273775aad94e7ae063e218c114811f0984ff43b4061b31",
+      "last_path": "formal_runs/PeMSD3_hasc_s20260926/last.pt",
+      "last_sha256": "673e8391c4817b3529ed53b8f5bcfc57eeaf517add563b3bd6780591d7b791a8"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "hasc",
+      "seed": 20260927,
+      "selected_epoch": 97,
+      "best_path": "formal_runs/PeMSD3_hasc_s20260927/best.pt",
+      "best_sha256": "57a80cf54defb64cfcfdef743e3a576404772bb4b0cb4d4237203c04cd189400",
+      "last_path": "formal_runs/PeMSD3_hasc_s20260927/last.pt",
+      "last_sha256": "502287e33648f7585c6c988611504adac9135af07983c90d17556c332eebc866"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "hasc",
+      "seed": 20260928,
+      "selected_epoch": 177,
+      "best_path": "formal_runs/PeMSD3_hasc_s20260928/best.pt",
+      "best_sha256": "e0416017e5e20c4d42a515f8b6f1ea4a998a4eccb972db0024666ac817024a39",
+      "last_path": "formal_runs/PeMSD3_hasc_s20260928/last.pt",
+      "last_sha256": "d1af5df081cabaeee4189d7c3cd73b7f717e492f9fb634edbc13674e10133d39"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 89,
+      "best_path": "formal_runs/PeMSD3_log_enc_asym_s20260924/best.pt",
+      "best_sha256": "23cfc6dba577eb2d889d5c1f1ac558f215eed0a6cf1495f5ad3c1e7e557e4f24",
+      "last_path": "formal_runs/PeMSD3_log_enc_asym_s20260924/last.pt",
+      "last_sha256": "0029a9b6a90898b1e61f13db2c65511dfb306cb8dce2ed88ad1f6e465d92588b"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 166,
+      "best_path": "formal_runs/PeMSD3_log_enc_asym_s20260925/best.pt",
+      "best_sha256": "500367ce391d43c198ad0ab9b1d90c900ad4c8d2d41254ab764c9915fc67b9f7",
+      "last_path": "formal_runs/PeMSD3_log_enc_asym_s20260925/last.pt",
+      "last_sha256": "cda29ead18b75dc93ec124c16c0725f8b9228fdb3bf52bad61ce51a6f14ada1a"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD3_log_enc_asym_s20260926/best.pt",
+      "best_sha256": "9823f0330d49f4c5d17509a13353bb533f2ad215535355de835b42496c28aad8",
+      "last_path": "formal_runs/PeMSD3_log_enc_asym_s20260926/last.pt",
+      "last_sha256": "c477985cb4ec43eace0da6d7dc967597c27586b9a8a7c07083a1d3e6224b8e9f"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 159,
+      "best_path": "formal_runs/PeMSD3_log_enc_asym_s20260927/best.pt",
+      "best_sha256": "091ca0322504b8957287b7548c4c62eabfc8a393f9a6e4586fed4fec01595b72",
+      "last_path": "formal_runs/PeMSD3_log_enc_asym_s20260927/last.pt",
+      "last_sha256": "e8ccf4ab4b14706af9de1bfc7fc1465bd2d4e5f4489219f0714894a737384aac"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 157,
+      "best_path": "formal_runs/PeMSD3_log_enc_asym_s20260928/best.pt",
+      "best_sha256": "31f513295ce5791ef8fb93a803be6862a1feecc67281cfb73e211d7c13b70e8f",
+      "last_path": "formal_runs/PeMSD3_log_enc_asym_s20260928/last.pt",
+      "last_sha256": "7634027d55a40df2150f46b8b2d5e2ee626da09468af549d949b642cff6279e4"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 197,
+      "best_path": "formal_runs/PeMSD3_enc_asym_s20260924/best.pt",
+      "best_sha256": "43e6389949323cf524a8c55430d196e03ebd09697a7da11e7615b13721b3b02d",
+      "last_path": "formal_runs/PeMSD3_enc_asym_s20260924/last.pt",
+      "last_sha256": "bf0e48bec03e6ec35126c953483fba3bc3ea77be0d8a72777bb9ae378c3b9c26"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 118,
+      "best_path": "formal_runs/PeMSD3_enc_asym_s20260925/best.pt",
+      "best_sha256": "095c7dd9eaec4b3e714955813bf5bc63983ee2a9e4693cfb99fbfad982e404c0",
+      "last_path": "formal_runs/PeMSD3_enc_asym_s20260925/last.pt",
+      "last_sha256": "dad1c6918ed620b94ae74551d80cf018b07803691b486e4a0be357a0eb09a769"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 189,
+      "best_path": "formal_runs/PeMSD3_enc_asym_s20260926/best.pt",
+      "best_sha256": "7bc5ca7f976bd1561c545b5b523086c7bd72dd6d751bc715c9a405505bf375f9",
+      "last_path": "formal_runs/PeMSD3_enc_asym_s20260926/last.pt",
+      "last_sha256": "d56cfa50f3fc615a945fd20363415a5bccd443e3a0150b09961d48ceb01d6cbe"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 191,
+      "best_path": "formal_runs/PeMSD3_enc_asym_s20260927/best.pt",
+      "best_sha256": "6583a03f5ce335e53b0c0b6983fb3f95f639c3d6e17ebbce70ad74bc816aa2ae",
+      "last_path": "formal_runs/PeMSD3_enc_asym_s20260927/last.pt",
+      "last_sha256": "14d649c957dc1d0eb68408ce6c06aedc86523dbe4b63a190a3ac056fd69127b4"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 177,
+      "best_path": "formal_runs/PeMSD3_enc_asym_s20260928/best.pt",
+      "best_sha256": "29d6741cb0aada255d6f1794ec434aeb631244699d89f1d2c29bcfa881b18e56",
+      "last_path": "formal_runs/PeMSD3_enc_asym_s20260928/last.pt",
+      "last_sha256": "6889d2e020b602480a0006426faee5e459e9f81611fd0c1f6668ec88a62d196c"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_h1",
+      "seed": 20260924,
+      "selected_epoch": 138,
+      "best_path": "formal_runs/PeMSD3_log_enc_h1_s20260924/best.pt",
+      "best_sha256": "681f7d3de24f49c9eb5f4c8998d5373a3d675770c366d5cd6673ed94b435b511",
+      "last_path": "formal_runs/PeMSD3_log_enc_h1_s20260924/last.pt",
+      "last_sha256": "ddafe256d04469051de45f951366274e90303dd274a96114c0abd1bfb4269c19"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_h1",
+      "seed": 20260925,
+      "selected_epoch": 105,
+      "best_path": "formal_runs/PeMSD3_log_enc_h1_s20260925/best.pt",
+      "best_sha256": "da5041442184aa85ae0b5df57dc6af8bf045b4eb598c820face8580fc829aafc",
+      "last_path": "formal_runs/PeMSD3_log_enc_h1_s20260925/last.pt",
+      "last_sha256": "0c6c80b5c36f6ea5d5352b6d0f15a94ad98a336b76a2a2680924cf19bca45142"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_h1",
+      "seed": 20260926,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD3_log_enc_h1_s20260926/best.pt",
+      "best_sha256": "0f4210bd010bf4b64ede0fd69b87fe977b6fede6cd32e8d4dd8d939a798f1d06",
+      "last_path": "formal_runs/PeMSD3_log_enc_h1_s20260926/last.pt",
+      "last_sha256": "194fbae63d464637a028b0f295f2586bc19042bf82f1fcafeb9c7d2ad31c3d0b"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_h1",
+      "seed": 20260927,
+      "selected_epoch": 191,
+      "best_path": "formal_runs/PeMSD3_log_enc_h1_s20260927/best.pt",
+      "best_sha256": "5a5171b858e5d39ebbdeba8025ecbad99eb58e384ef6b904579284c859f3c0fd",
+      "last_path": "formal_runs/PeMSD3_log_enc_h1_s20260927/last.pt",
+      "last_sha256": "b94cb08a522a0bba701f9f5df753f2cc324a975a1950ed7bee0c8cba44b1c2a6"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "log_enc_h1",
+      "seed": 20260928,
+      "selected_epoch": 177,
+      "best_path": "formal_runs/PeMSD3_log_enc_h1_s20260928/best.pt",
+      "best_sha256": "b445da7d8516aca3fc3162fc6e0312155200add0cb4eb9c9b3e4acff9a8ff29b",
+      "last_path": "formal_runs/PeMSD3_log_enc_h1_s20260928/last.pt",
+      "last_sha256": "5813b61f1103afac3faebdca443be172e2e6b109e410b46f6bee1b20346d7061"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260924,
+      "selected_epoch": 171,
+      "best_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260924/best.pt",
+      "best_sha256": "b0ad0d56e1dc3e82714e03b3f9d08590a27f3e2ccd8f5b1bb21453abbb55d449",
+      "last_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260924/last.pt",
+      "last_sha256": "f590bacf03ac5fd06e1292fed47fb21c0740d2913fd759530836224ad5246a05"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260925,
+      "selected_epoch": 191,
+      "best_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260925/best.pt",
+      "best_sha256": "2584b724437187a9a57658aac82e183af5c122d5ec0d88a749c92ca834e05f75",
+      "last_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260925/last.pt",
+      "last_sha256": "6ecb843ab9a981ac03443bf7d657792b445dfe76915e7b7c81a165cd21b8b051"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260926,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260926/best.pt",
+      "best_sha256": "1b42b1f7a9b48d0885356493e72e717664f4c91bd208a7efb142cd86ad6b6dac",
+      "last_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260926/last.pt",
+      "last_sha256": "e3270214e548b91918dc0072e9f2b5aeb3047a28efd7b1d878794680509879c9"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260927,
+      "selected_epoch": 135,
+      "best_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260927/best.pt",
+      "best_sha256": "5ca8ae3497c52a341658d60f0f7288f1f91a9a807c69b5f7671f309b3fb7fb58",
+      "last_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260927/last.pt",
+      "last_sha256": "2c78feda1246917309a37a2a2fd7e8494539845626f7ccc8f59e3cd9672a30d3"
+    },
+    {
+      "dataset": "PeMSD3",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260928,
+      "selected_epoch": 177,
+      "best_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260928/best.pt",
+      "best_sha256": "8e32e8f25ab5d235750899149532b79fc858817adc78657dde4c28769da81b7f",
+      "last_path": "formal_runs/PeMSD3_mono_slopegate_asym_s20260928/last.pt",
+      "last_sha256": "135c15ae194f7420dfce66343b46a5dd17037510d411266beae87090468e6857"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "stid",
+      "seed": 20260924,
+      "selected_epoch": 194,
+      "best_path": "formal_runs/PeMSD4_stid_s20260924/best.pt",
+      "best_sha256": "b217a03fef8aa46a2901127c8849ecd73a8d765bbf1a2f2a965929aa630dd908",
+      "last_path": "formal_runs/PeMSD4_stid_s20260924/last.pt",
+      "last_sha256": "a47f78f1f010552191cf78f32d1bda83a39f82c80ec426781bf8621ccc5a8ee3"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "stid",
+      "seed": 20260925,
+      "selected_epoch": 194,
+      "best_path": "formal_runs/PeMSD4_stid_s20260925/best.pt",
+      "best_sha256": "0b46a83c834fdf51003ad135912e103f16cf9724bac97f6def5c6cfc8a734006",
+      "last_path": "formal_runs/PeMSD4_stid_s20260925/last.pt",
+      "last_sha256": "20e8a9b400e89e2ff7ec07cafd3b6fd2266c85d795c124dc22320afc13000065"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "stid",
+      "seed": 20260926,
+      "selected_epoch": 156,
+      "best_path": "formal_runs/PeMSD4_stid_s20260926/best.pt",
+      "best_sha256": "90cb3570f59ec51cbcd4633bb2cb6f19c3c54db8c89c0b207e18c34ddd29ee03",
+      "last_path": "formal_runs/PeMSD4_stid_s20260926/last.pt",
+      "last_sha256": "e451a20a729214457af2dd7b612d406577dfdd618ea8e935800d2b4fa1f7174e"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "stid",
+      "seed": 20260927,
+      "selected_epoch": 196,
+      "best_path": "formal_runs/PeMSD4_stid_s20260927/best.pt",
+      "best_sha256": "4e700fd5ab7ab7bfbb23e4cdab45fb440bcb2ca3fa3bf9a22e0f5ef8c1c30d04",
+      "last_path": "formal_runs/PeMSD4_stid_s20260927/last.pt",
+      "last_sha256": "d67ea6fb77753f4811a739095bfe16b81a7fada9c20d243cffaa516b5974ed0e"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "stid",
+      "seed": 20260928,
+      "selected_epoch": 191,
+      "best_path": "formal_runs/PeMSD4_stid_s20260928/best.pt",
+      "best_sha256": "409983e3f66ee673676116b928f488c229d929644e47b5097a8d147a23515f96",
+      "last_path": "formal_runs/PeMSD4_stid_s20260928/last.pt",
+      "last_sha256": "38abd75dce29c7536195e9ad94d0af705c665b72ba18d8c64b22dfa8ce41c4b3"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "ac",
+      "seed": 20260924,
+      "selected_epoch": 158,
+      "best_path": "formal_runs/PeMSD4_ac_s20260924/best.pt",
+      "best_sha256": "59f629cfdbbc43adb50fa4cf3d457c78e016ba3ba498651e7c57dc6bc4507181",
+      "last_path": "formal_runs/PeMSD4_ac_s20260924/last.pt",
+      "last_sha256": "76a79a256831915385581b2361300194eb7faf398acbbb59505c48b9ae447898"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "ac",
+      "seed": 20260925,
+      "selected_epoch": 160,
+      "best_path": "formal_runs/PeMSD4_ac_s20260925/best.pt",
+      "best_sha256": "8349414fcb4e08c469d7fde5fa0dd84bd1d85deef89458b616ba72c82086a16c",
+      "last_path": "formal_runs/PeMSD4_ac_s20260925/last.pt",
+      "last_sha256": "13b09d73cbf31f9c1e6cd90db71fd6a8d70dfb32298cdca44001fd3d38b618de"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "ac",
+      "seed": 20260926,
+      "selected_epoch": 144,
+      "best_path": "formal_runs/PeMSD4_ac_s20260926/best.pt",
+      "best_sha256": "7d9d37e3c12be339b380e7293d4814128661f43b43d6fe99999391e3a1d497fb",
+      "last_path": "formal_runs/PeMSD4_ac_s20260926/last.pt",
+      "last_sha256": "bde77e5ab2d5646c9ccce5807e32bb34990d9ec76af4f3d007f0dd2c0c1b0f47"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "ac",
+      "seed": 20260927,
+      "selected_epoch": 165,
+      "best_path": "formal_runs/PeMSD4_ac_s20260927/best.pt",
+      "best_sha256": "d38cb2db759c4316ef87362192435af91ba95597559c9d5b0cb7f0e78e4f2e98",
+      "last_path": "formal_runs/PeMSD4_ac_s20260927/last.pt",
+      "last_sha256": "a92cd08774eaa8018dfac3313c6c0d36766407c13ecfec30781c7eae2f79a302"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "ac",
+      "seed": 20260928,
+      "selected_epoch": 198,
+      "best_path": "formal_runs/PeMSD4_ac_s20260928/best.pt",
+      "best_sha256": "d51e562c0c227841c3f9491294ea0f0d253422515fbcfe4b71064ab1b89b3082",
+      "last_path": "formal_runs/PeMSD4_ac_s20260928/last.pt",
+      "last_sha256": "59e78f3bffff80ce63e4e1e5a196e3b5e4c754ff066b0a0f592e76f1bd9f23f1"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "hasc",
+      "seed": 20260924,
+      "selected_epoch": 180,
+      "best_path": "formal_runs/PeMSD4_hasc_s20260924/best.pt",
+      "best_sha256": "bba2277b5bb5e11a24d21faaee321b327ee6ce1c71be4bb956ba7a71f9c0704b",
+      "last_path": "formal_runs/PeMSD4_hasc_s20260924/last.pt",
+      "last_sha256": "74fef96282e5c18e18149094b90036eddd46c7c14dac252d80fc45d85c938368"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "hasc",
+      "seed": 20260925,
+      "selected_epoch": 159,
+      "best_path": "formal_runs/PeMSD4_hasc_s20260925/best.pt",
+      "best_sha256": "727682fbe1aa6f5bcad2e54bd08f371b25ed2b1a672fa073765a6b792a34c1df",
+      "last_path": "formal_runs/PeMSD4_hasc_s20260925/last.pt",
+      "last_sha256": "54a5304225a3fb50a16f84fc57de419d5422bf6dfee6ebe7d4a843d05539f9e2"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "hasc",
+      "seed": 20260926,
+      "selected_epoch": 167,
+      "best_path": "formal_runs/PeMSD4_hasc_s20260926/best.pt",
+      "best_sha256": "f56280eb26a7d86f961114f2e1f2ad710809442c94df78161c7ea45900248a55",
+      "last_path": "formal_runs/PeMSD4_hasc_s20260926/last.pt",
+      "last_sha256": "73c3a6cefe29e39df0e642b3be3b8aa90984c3bd7ed318a0e0b2c1e046ec5dc9"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "hasc",
+      "seed": 20260927,
+      "selected_epoch": 196,
+      "best_path": "formal_runs/PeMSD4_hasc_s20260927/best.pt",
+      "best_sha256": "52701b3bd4f6bb20105bad55cb317158b24ad7f04fed3348f3fc79394c30d16b",
+      "last_path": "formal_runs/PeMSD4_hasc_s20260927/last.pt",
+      "last_sha256": "516213b98c9ec60f8e166281273abeae21e1007a66a5994d3f5b6686a8bcfc3b"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "hasc",
+      "seed": 20260928,
+      "selected_epoch": 194,
+      "best_path": "formal_runs/PeMSD4_hasc_s20260928/best.pt",
+      "best_sha256": "98d8b64d9a3afec31f1a283ad3b0bcfd28eae8e6d370b3adb2f16f498fa828a0",
+      "last_path": "formal_runs/PeMSD4_hasc_s20260928/last.pt",
+      "last_sha256": "7992c8decc295b12dac1bf580067ecc2865d0978954443165ac0343ab33e4196"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 191,
+      "best_path": "formal_runs/PeMSD4_log_enc_asym_s20260924/best.pt",
+      "best_sha256": "56c4382c87b04d586fbfc7c697aaa504027184500344fafa2bfebc450052f0ec",
+      "last_path": "formal_runs/PeMSD4_log_enc_asym_s20260924/last.pt",
+      "last_sha256": "d8996a340fbd1e5ca21342f4cc507d794627bfbdb3aa3017c02289f187b8782e"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 159,
+      "best_path": "formal_runs/PeMSD4_log_enc_asym_s20260925/best.pt",
+      "best_sha256": "eb11c0f342ebcf2b60605b9b499f946a404e812cfb2c8573b54ca2ce7fb5724a",
+      "last_path": "formal_runs/PeMSD4_log_enc_asym_s20260925/last.pt",
+      "last_sha256": "fead166fad7f7af997d0d84b443d3b44ecdd97036db43dc4c43ab98ea77f9ce7"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 171,
+      "best_path": "formal_runs/PeMSD4_log_enc_asym_s20260926/best.pt",
+      "best_sha256": "cc973db5fdfe29934c83d063604fc5d433b17ce5cb89f397f8eea2ec065445bc",
+      "last_path": "formal_runs/PeMSD4_log_enc_asym_s20260926/last.pt",
+      "last_sha256": "cc7dd28bb90ede8305c2a7c347c136fd90564911412f9e6951f276a7ca3a99b2"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 168,
+      "best_path": "formal_runs/PeMSD4_log_enc_asym_s20260927/best.pt",
+      "best_sha256": "bba139080b42037d9ffbf1d33fb3f92e9d04ffb8eca96fa3b86ab8988cbd3358",
+      "last_path": "formal_runs/PeMSD4_log_enc_asym_s20260927/last.pt",
+      "last_sha256": "a445c0f92dbed5224733317f0c5876186cc19de8158fda982426f27cd1a5998d"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 156,
+      "best_path": "formal_runs/PeMSD4_log_enc_asym_s20260928/best.pt",
+      "best_sha256": "f060d55972c4720fc4cffd1d9d92c0c3eb703e73ece25e0feebe68740368f2e1",
+      "last_path": "formal_runs/PeMSD4_log_enc_asym_s20260928/last.pt",
+      "last_sha256": "c96e4643580670795e6312a56c9c10a8bd6300e2ebb81d0d20c85d38c4ea75b5"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 194,
+      "best_path": "formal_runs/PeMSD4_enc_asym_s20260924/best.pt",
+      "best_sha256": "e82e4a27458a1b0c37e23fc2f42ef07f6da4b3144df66b1da2ff952d2f2a4ec9",
+      "last_path": "formal_runs/PeMSD4_enc_asym_s20260924/last.pt",
+      "last_sha256": "03fd21f067dc931b7eb439bf65ae0cefb7cf95a945b6e1fe5b3def56ac3c65e9"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 111,
+      "best_path": "formal_runs/PeMSD4_enc_asym_s20260925/best.pt",
+      "best_sha256": "c69843ccb7999dfe686a4c0357aa8d8bcb126eaaad9867488bc369ab69a9d911",
+      "last_path": "formal_runs/PeMSD4_enc_asym_s20260925/last.pt",
+      "last_sha256": "5d0b828fbc702882bd9ea4caf9ba82d0060de7e49217a003a4a6d9a9621879e1"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 199,
+      "best_path": "formal_runs/PeMSD4_enc_asym_s20260926/best.pt",
+      "best_sha256": "161a08611e18815ab52e48675ad52dfcca16fa9f3db9b6f98590ed0cfd4fadc8",
+      "last_path": "formal_runs/PeMSD4_enc_asym_s20260926/last.pt",
+      "last_sha256": "316961338cbf86b236550aeb1d1d87d7440756b0971b08848a3e9d2244929d68"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 187,
+      "best_path": "formal_runs/PeMSD4_enc_asym_s20260927/best.pt",
+      "best_sha256": "f62aafc30b39695569e4ae146b15f6781d8767fb1a63e0b47c9dc82a852fb432",
+      "last_path": "formal_runs/PeMSD4_enc_asym_s20260927/last.pt",
+      "last_sha256": "9afbbe1a8a5b08416a1324496cef46b658a40fbbdc5e91ed7648cea27f6a3793"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 196,
+      "best_path": "formal_runs/PeMSD4_enc_asym_s20260928/best.pt",
+      "best_sha256": "48b110bd72e6437d52fafc3f8ec988e54ad16486fda850a55838464b153ce25b",
+      "last_path": "formal_runs/PeMSD4_enc_asym_s20260928/last.pt",
+      "last_sha256": "0988348f611732427bec5e5253b1249e9327955e41975bf34a64c6f81795e170"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_h1",
+      "seed": 20260924,
+      "selected_epoch": 191,
+      "best_path": "formal_runs/PeMSD4_log_enc_h1_s20260924/best.pt",
+      "best_sha256": "1885b2c8a10a396816da3439312905aedbbfe33e0ba11dcc4bb713abdaf38a07",
+      "last_path": "formal_runs/PeMSD4_log_enc_h1_s20260924/last.pt",
+      "last_sha256": "8cb7a8bc22833eba535f4b62464dcec383cbf56da88fc7a1cbfbdee067285211"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_h1",
+      "seed": 20260925,
+      "selected_epoch": 111,
+      "best_path": "formal_runs/PeMSD4_log_enc_h1_s20260925/best.pt",
+      "best_sha256": "6e21207960b05281246bdbf2e8091d5c94945df82ed9aa15b6e635f7bfd4f618",
+      "last_path": "formal_runs/PeMSD4_log_enc_h1_s20260925/last.pt",
+      "last_sha256": "ad68e9af3437be7ed65cd3c291867c0fc58abbdbc5032596805f15df9772854a"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_h1",
+      "seed": 20260926,
+      "selected_epoch": 171,
+      "best_path": "formal_runs/PeMSD4_log_enc_h1_s20260926/best.pt",
+      "best_sha256": "006eff1767b165904c2f584ff346d081d6fff872774d7f75f635a587a1c705ab",
+      "last_path": "formal_runs/PeMSD4_log_enc_h1_s20260926/last.pt",
+      "last_sha256": "060881cbcd2f92cc32a9a5b97398503013dbc28c65778f91006416bad0abb24a"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_h1",
+      "seed": 20260927,
+      "selected_epoch": 186,
+      "best_path": "formal_runs/PeMSD4_log_enc_h1_s20260927/best.pt",
+      "best_sha256": "b2afb3333ab330cf69df6825bb845e8c07ca5ba639662c8b7cd6d47bf3a0e9e8",
+      "last_path": "formal_runs/PeMSD4_log_enc_h1_s20260927/last.pt",
+      "last_sha256": "c7ce06be7991c5a4806f5ef3dd29a994d43ce1f65a0f81091fa291cc2c0b1033"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "log_enc_h1",
+      "seed": 20260928,
+      "selected_epoch": 187,
+      "best_path": "formal_runs/PeMSD4_log_enc_h1_s20260928/best.pt",
+      "best_sha256": "4872b3d68394ff744aef6b5100b937e1b494680a1405f403bb49564709128fee",
+      "last_path": "formal_runs/PeMSD4_log_enc_h1_s20260928/last.pt",
+      "last_sha256": "e122d1310cb4720dc1a945e95133e286fbfa4b747e5a0de96a6ddd9892b09845"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260924,
+      "selected_epoch": 180,
+      "best_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260924/best.pt",
+      "best_sha256": "172b708b89c1484daed349d967aa96c2f287928e9fbc40963239da8e1946484c",
+      "last_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260924/last.pt",
+      "last_sha256": "d07f45931c7f3ac99b49bf3294cd6658e458f02a2be66ca78dda8fb6ca252bf0"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260925,
+      "selected_epoch": 141,
+      "best_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260925/best.pt",
+      "best_sha256": "f1d2a5aa7f72195736f9fd4167b3f4764ef64d179be071eeeba53764d70a34fa",
+      "last_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260925/last.pt",
+      "last_sha256": "0b4c9c8c2b394b2fa3c895ccc28e130a6a953f7939074d841bd08b70f781ee21"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260926,
+      "selected_epoch": 183,
+      "best_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260926/best.pt",
+      "best_sha256": "1cb22b2cb42c4122623a7a22ae5505b94ce7a634280db3d2836ecfef08a9c9fd",
+      "last_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260926/last.pt",
+      "last_sha256": "0eb8c9f08876b02c251388f22ae5f383094cd601cc86945854a02655ab6e14b6"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260927,
+      "selected_epoch": 198,
+      "best_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260927/best.pt",
+      "best_sha256": "8f2047acec60bff889cb534c3156868b7b540d24d19e084d818b65f0de80632a",
+      "last_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260927/last.pt",
+      "last_sha256": "01f39a9163b759f96d5c8f4e808297d7057e08943eacc74842d086b80e5eb490"
+    },
+    {
+      "dataset": "PeMSD4",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260928,
+      "selected_epoch": 150,
+      "best_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260928/best.pt",
+      "best_sha256": "8a6d8399fbdcae61ca94482dd164457c456e82ad7a4582ea3677daf1fadbd89c",
+      "last_path": "formal_runs/PeMSD4_mono_slopegate_asym_s20260928/last.pt",
+      "last_sha256": "f39526e3e7749c22d684ff5e47e110fdce01535f306c2a5bb6f84aae9c495784"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "stid",
+      "seed": 20260924,
+      "selected_epoch": 185,
+      "best_path": "formal_runs/PeMSD7_stid_s20260924/best.pt",
+      "best_sha256": "3162e8180461513616a7ce5a7884bcfb193133d0bc90b0383eb43837caab187e",
+      "last_path": "formal_runs/PeMSD7_stid_s20260924/last.pt",
+      "last_sha256": "7bbd21a15f3c8b89369f7b0e753708c76dfb242188c9fac9fe4a5dc27414edcd"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "stid",
+      "seed": 20260925,
+      "selected_epoch": 180,
+      "best_path": "formal_runs/PeMSD7_stid_s20260925/best.pt",
+      "best_sha256": "18b7af3827dc6b41167685ecd27bce671db73a598339a6f155b119eb1e1ae386",
+      "last_path": "formal_runs/PeMSD7_stid_s20260925/last.pt",
+      "last_sha256": "95853c06df706bc116b9b57d8e90de79f73d2ded8014f7f499b2122b2fd422fe"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "stid",
+      "seed": 20260926,
+      "selected_epoch": 149,
+      "best_path": "formal_runs/PeMSD7_stid_s20260926/best.pt",
+      "best_sha256": "e2315a5f2f7b7bf4a9c317834e45871cd06585bdfddf689712644cdf2c1081ea",
+      "last_path": "formal_runs/PeMSD7_stid_s20260926/last.pt",
+      "last_sha256": "086fec390d03654fac5157fa62474806a3f300e476fa964848b3d5a268876cd0"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "stid",
+      "seed": 20260927,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD7_stid_s20260927/best.pt",
+      "best_sha256": "9daf7b4e71c1c8edfa11a3396d7a884035313b13383526c203945f71868d5822",
+      "last_path": "formal_runs/PeMSD7_stid_s20260927/last.pt",
+      "last_sha256": "dfcb08389336ad0e57db9f91cb1ebec045087360b4c8a4ba3fc37cd1c7ec0296"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "stid",
+      "seed": 20260928,
+      "selected_epoch": 195,
+      "best_path": "formal_runs/PeMSD7_stid_s20260928/best.pt",
+      "best_sha256": "dd34f67af5ebdc1b2dca7aeca888abdd0fe55e1f04ea740500358137aacbc42c",
+      "last_path": "formal_runs/PeMSD7_stid_s20260928/last.pt",
+      "last_sha256": "08456a63aa650cbf1f9b1fffd54ce0753f44de580f0692c5600562310e028363"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "ac",
+      "seed": 20260924,
+      "selected_epoch": 126,
+      "best_path": "formal_runs/PeMSD7_ac_s20260924/best.pt",
+      "best_sha256": "b69b61c6171f0e3a75a4604fc731f727a6cecb0c3aa66c122a369261f93c2659",
+      "last_path": "formal_runs/PeMSD7_ac_s20260924/last.pt",
+      "last_sha256": "f1a3cdb5fe6ea924df4e3bf33a707d423f68ca37123c917eb6b2cfec6a60d786"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "ac",
+      "seed": 20260925,
+      "selected_epoch": 182,
+      "best_path": "formal_runs/PeMSD7_ac_s20260925/best.pt",
+      "best_sha256": "d077896d434f7fe134b566779be41be24ba5653c8043c0bdee87182b48397141",
+      "last_path": "formal_runs/PeMSD7_ac_s20260925/last.pt",
+      "last_sha256": "205ab165a167b73828d24b7cf13dbb145636ed5aac1ed4c5a041f38eec6fab0d"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "ac",
+      "seed": 20260926,
+      "selected_epoch": 172,
+      "best_path": "formal_runs/PeMSD7_ac_s20260926/best.pt",
+      "best_sha256": "1be81dabd16a6f607a9d7e6da095133ec2a09df7877f6c06762929b9551cb67b",
+      "last_path": "formal_runs/PeMSD7_ac_s20260926/last.pt",
+      "last_sha256": "4f0fc04a05429fc64a057b211db20440e98699e206b47617e304cd31c9150907"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "ac",
+      "seed": 20260927,
+      "selected_epoch": 192,
+      "best_path": "formal_runs/PeMSD7_ac_s20260927/best.pt",
+      "best_sha256": "2d6bfae6b77afc20670f1962d65d8e19bf253e9d160b3ab3926fa6590ed252ba",
+      "last_path": "formal_runs/PeMSD7_ac_s20260927/last.pt",
+      "last_sha256": "73eb71c152824d46b8b6dae26ebc4a4f80edaaaeb9959d91cd6873b9cc1ecd7b"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "ac",
+      "seed": 20260928,
+      "selected_epoch": 168,
+      "best_path": "formal_runs/PeMSD7_ac_s20260928/best.pt",
+      "best_sha256": "7bd9bd692b9f74a8a1193ab962fdf2edb42b09fa1681de357e91e417a4c40c9d",
+      "last_path": "formal_runs/PeMSD7_ac_s20260928/last.pt",
+      "last_sha256": "1194ba0c1c182afe02c960c635a8839f436f9443e6f48c427c30576f05552e5c"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "hasc",
+      "seed": 20260924,
+      "selected_epoch": 171,
+      "best_path": "formal_runs/PeMSD7_hasc_s20260924/best.pt",
+      "best_sha256": "d7566396d1ff3c967ec3c0ed0a655d5f4fa587d0749dbff7201f41ce2a8643dd",
+      "last_path": "formal_runs/PeMSD7_hasc_s20260924/last.pt",
+      "last_sha256": "cf3f5d370561e2e4cef48bfe23a20cd5c608ce0dcae6b1f7a5d29eed39bad12d"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "hasc",
+      "seed": 20260925,
+      "selected_epoch": 180,
+      "best_path": "formal_runs/PeMSD7_hasc_s20260925/best.pt",
+      "best_sha256": "fb9900a4a903c919081c51a5fba8da29831c9a2fbc23b640bff77461743a3eb0",
+      "last_path": "formal_runs/PeMSD7_hasc_s20260925/last.pt",
+      "last_sha256": "1392112f48320020077924a6de4a5e11aeb699b013d2f57509d0b469c688315e"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "hasc",
+      "seed": 20260926,
+      "selected_epoch": 172,
+      "best_path": "formal_runs/PeMSD7_hasc_s20260926/best.pt",
+      "best_sha256": "14d92c34683efc3e7ab97775c9ed2224145255d7447036df84f512e7024138fd",
+      "last_path": "formal_runs/PeMSD7_hasc_s20260926/last.pt",
+      "last_sha256": "17301a2cb61a38051d51aea05fde561052c3cec28cda27ef5a2fd8e942170025"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "hasc",
+      "seed": 20260927,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD7_hasc_s20260927/best.pt",
+      "best_sha256": "5d8310652850848db4ae1afed141efa414a113a24d0cb76c5cc27016bd2fd218",
+      "last_path": "formal_runs/PeMSD7_hasc_s20260927/last.pt",
+      "last_sha256": "5be7cef0e6f06cf7f71f5c2ed11126a998af2f161c7a217f96d2848b668e65ef"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "hasc",
+      "seed": 20260928,
+      "selected_epoch": 198,
+      "best_path": "formal_runs/PeMSD7_hasc_s20260928/best.pt",
+      "best_sha256": "c054970d0dd9c6861f1df3318f4794e2ef0ce6d2aa130c3e90e604e0d36618b1",
+      "last_path": "formal_runs/PeMSD7_hasc_s20260928/last.pt",
+      "last_sha256": "b1cd2c77ce1e8e586b4fce35ad21d27b5a95d1f877fcd5e2cf76d36bae7956f3"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "log_enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 197,
+      "best_path": "formal_runs/PeMSD7_log_enc_asym_s20260924/best.pt",
+      "best_sha256": "3ec68ea563618c97204c29ad08e998955b385bac8e1fa969ec27a36de200effe",
+      "last_path": "formal_runs/PeMSD7_log_enc_asym_s20260924/last.pt",
+      "last_sha256": "5dd43d24d07885b115d0e72e9bf2c2bb6c80fc8fbb8a80b4238ce3a8b56b2b90"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "log_enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 105,
+      "best_path": "formal_runs/PeMSD7_log_enc_asym_s20260925/best.pt",
+      "best_sha256": "dbbc3e46cc686ff72baeee719d667bc0b20a6c1399d3b959464228a53658066d",
+      "last_path": "formal_runs/PeMSD7_log_enc_asym_s20260925/last.pt",
+      "last_sha256": "81bcc9390b080ed5d9d08ffde6d06286a7ded64e6bc3c4793e260aac4fa9e125"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "log_enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 149,
+      "best_path": "formal_runs/PeMSD7_log_enc_asym_s20260926/best.pt",
+      "best_sha256": "24db12b8e93abefd7fd4bb23b8ccc8a964f37267e0efeef6bf0da77eb85e7033",
+      "last_path": "formal_runs/PeMSD7_log_enc_asym_s20260926/last.pt",
+      "last_sha256": "0fe8cc834216120a874c052fffdd7c181d71a3b91574ed6a89ac4b8fe27acab1"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "log_enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 200,
+      "best_path": "formal_runs/PeMSD7_log_enc_asym_s20260927/best.pt",
+      "best_sha256": "8bbcc33521b05510e99db3ac4898e6b3d5d7748655aed45fc245a42b1a9b570d",
+      "last_path": "formal_runs/PeMSD7_log_enc_asym_s20260927/last.pt",
+      "last_sha256": "7a976f7b54bd7011a80a2fb4d44d32687786a73a4d6a26fa72df69917f612217"
+    },
+    {
+      "dataset": "PeMSD7",
+      "variant": "log_enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 122,
+      "best_path": "formal_runs/PeMSD7_log_enc_asym_s20260928/best.pt",
+      "best_sha256": "d9ce3ca48e03271f416f4d5207b29b4374da89ca272c951622122aef3abcd54b",
+      "last_path": "formal_runs/PeMSD7_log_enc_asym_s20260928/last.pt",
+      "last_sha256": "9f6c70b1e9d539a44a878f98b7a8463cc756be789fb419f7630016ace86c60c9"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "stid",
+      "seed": 20260924,
+      "selected_epoch": 190,
+      "best_path": "formal_runs/PeMSD8_stid_s20260924/best.pt",
+      "best_sha256": "944010d99838ef39ba4185aa0fba6a57b4ca733651d56f386a913f6db0836a1b",
+      "last_path": "formal_runs/PeMSD8_stid_s20260924/last.pt",
+      "last_sha256": "74dca865ab513760d926ac05425fc9ff63cb257e27116e75bff95f546a80f92a"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "stid",
+      "seed": 20260925,
+      "selected_epoch": 76,
+      "best_path": "formal_runs/PeMSD8_stid_s20260925/best.pt",
+      "best_sha256": "da7c66ee64e648c1819c0cc18409b66014af87aa563aa87a778245f4ddc284bd",
+      "last_path": "formal_runs/PeMSD8_stid_s20260925/last.pt",
+      "last_sha256": "ee13f24d95fd2578cec2a9db4851f584066f75ded5ab3bf46f7f346bc0901c63"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "stid",
+      "seed": 20260926,
+      "selected_epoch": 64,
+      "best_path": "formal_runs/PeMSD8_stid_s20260926/best.pt",
+      "best_sha256": "f9e5a5772b7a0f116849a197a12cf6f3bbac4b74a90d853d47cc70805a8e9292",
+      "last_path": "formal_runs/PeMSD8_stid_s20260926/last.pt",
+      "last_sha256": "924eb6ef7e38f4531b4b45522e1ec3b579a0107d17285c469ac55f62615ee72c"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "stid",
+      "seed": 20260927,
+      "selected_epoch": 82,
+      "best_path": "formal_runs/PeMSD8_stid_s20260927/best.pt",
+      "best_sha256": "f75adb7e136e2a6b3437fc98f31f45f0c28a913c43cba8f1ac33ac9048dab084",
+      "last_path": "formal_runs/PeMSD8_stid_s20260927/last.pt",
+      "last_sha256": "ff1c4042bc6e696f4fe826f5afe89b5c8fb8847f1b66df1499c23d2b253c3361"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "stid",
+      "seed": 20260928,
+      "selected_epoch": 85,
+      "best_path": "formal_runs/PeMSD8_stid_s20260928/best.pt",
+      "best_sha256": "c2d58ad63d3f8716d00fa891cfa33b2b2c12877512826e641f2407c5f30fe6c7",
+      "last_path": "formal_runs/PeMSD8_stid_s20260928/last.pt",
+      "last_sha256": "154d5a9e906e0cda12524ec84626ae7f83bae461fd3058442325f3f9a211a749"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "ac",
+      "seed": 20260924,
+      "selected_epoch": 60,
+      "best_path": "formal_runs/PeMSD8_ac_s20260924/best.pt",
+      "best_sha256": "f90def82877c64e8489a6f9352cc6460210288bbcf936081bf022ad81d3be32c",
+      "last_path": "formal_runs/PeMSD8_ac_s20260924/last.pt",
+      "last_sha256": "8b9f483377fd0961fb057ff311602c633b6f0c8aadd2256f64ecfff0392b4f55"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "ac",
+      "seed": 20260925,
+      "selected_epoch": 53,
+      "best_path": "formal_runs/PeMSD8_ac_s20260925/best.pt",
+      "best_sha256": "f07b6ee882f5a9725e598f3aadc7ac5cc4c97dfe933960e29aaed4e03e1db642",
+      "last_path": "formal_runs/PeMSD8_ac_s20260925/last.pt",
+      "last_sha256": "5dbfdd543e3bc8c8e45a9127b922a5cf2648d167f227fe399dd1583cedb22c4e"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "ac",
+      "seed": 20260926,
+      "selected_epoch": 73,
+      "best_path": "formal_runs/PeMSD8_ac_s20260926/best.pt",
+      "best_sha256": "cedf405e0b136e63882bceca8a2b673f88b84975cf05bde1661bda7df1403de3",
+      "last_path": "formal_runs/PeMSD8_ac_s20260926/last.pt",
+      "last_sha256": "fafb59ecea956d8fd119a6b4467d95200cbd44fad2eeb0ebd8848189f49eafc2"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "ac",
+      "seed": 20260927,
+      "selected_epoch": 29,
+      "best_path": "formal_runs/PeMSD8_ac_s20260927/best.pt",
+      "best_sha256": "50e71b6cc223b5c4bc60162f8d9a1cd9db112d0272d9f7672640d1defd69f7cb",
+      "last_path": "formal_runs/PeMSD8_ac_s20260927/last.pt",
+      "last_sha256": "f54f10bb84718470a051c6ed9c5ed714ecd1f36b0fe1eb75b9f633183a7dbfce"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "ac",
+      "seed": 20260928,
+      "selected_epoch": 40,
+      "best_path": "formal_runs/PeMSD8_ac_s20260928/best.pt",
+      "best_sha256": "7cd8fc453e6facb5a25425f2f00a215a3a3c47559434e646c3898f2b70f08e59",
+      "last_path": "formal_runs/PeMSD8_ac_s20260928/last.pt",
+      "last_sha256": "5144188bb1679739975d198d3bebb104de05211e3db3349324489bb951717eeb"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "hasc",
+      "seed": 20260924,
+      "selected_epoch": 52,
+      "best_path": "formal_runs/PeMSD8_hasc_s20260924/best.pt",
+      "best_sha256": "ee237879d014bc4720e31c08c4f9173971c98dbc2389fb67dc55c1143b3846e7",
+      "last_path": "formal_runs/PeMSD8_hasc_s20260924/last.pt",
+      "last_sha256": "2bce575cadda01763cc318270017be5dc5fd587929f4febd17cdbcb8828a9c0b"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "hasc",
+      "seed": 20260925,
+      "selected_epoch": 67,
+      "best_path": "formal_runs/PeMSD8_hasc_s20260925/best.pt",
+      "best_sha256": "0ec1a451da3f1e68f785566e323a693d8ca819368a5841a7f416f2ba80f5166e",
+      "last_path": "formal_runs/PeMSD8_hasc_s20260925/last.pt",
+      "last_sha256": "8b42f9277165b0532b30e1edd9fce224ccac27a0facdf30dea5c5ad41706da9a"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "hasc",
+      "seed": 20260926,
+      "selected_epoch": 73,
+      "best_path": "formal_runs/PeMSD8_hasc_s20260926/best.pt",
+      "best_sha256": "6367da62d28636185de903f161467f23d66656a26efc4862d03be165852b1aa0",
+      "last_path": "formal_runs/PeMSD8_hasc_s20260926/last.pt",
+      "last_sha256": "046719ae9eb3ed34bafb27e3bdfe2c3e419c963153f01c25e85deff55b81aa4d"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "hasc",
+      "seed": 20260927,
+      "selected_epoch": 102,
+      "best_path": "formal_runs/PeMSD8_hasc_s20260927/best.pt",
+      "best_sha256": "9bf05e29a0075f4f682c32e0cc203f39b26050d3cbd1dfb5abca4530f5943e94",
+      "last_path": "formal_runs/PeMSD8_hasc_s20260927/last.pt",
+      "last_sha256": "ad61b37461cf9a65717b23d671cd6b1f05c4f620b382481317e9d4e8fb74cde2"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "hasc",
+      "seed": 20260928,
+      "selected_epoch": 69,
+      "best_path": "formal_runs/PeMSD8_hasc_s20260928/best.pt",
+      "best_sha256": "ffe99b3758a333de3ddc3f20fc98f662321a6ca06db3d2042dc8f919cffa1fd4",
+      "last_path": "formal_runs/PeMSD8_hasc_s20260928/last.pt",
+      "last_sha256": "c34dfc7bcf48af287be7d250ddaf1ff21b9b534bceed4f8b9c10385191790e60"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 75,
+      "best_path": "formal_runs/PeMSD8_log_enc_asym_s20260924/best.pt",
+      "best_sha256": "ab2beeb00a446d9dd539c5272e24cd673a98e449f99f8f3776eeb9266264010c",
+      "last_path": "formal_runs/PeMSD8_log_enc_asym_s20260924/last.pt",
+      "last_sha256": "b9fca462d39645e99b0af908cd508ebb14bb6b7f3588fe83e0d7919de0237696"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 53,
+      "best_path": "formal_runs/PeMSD8_log_enc_asym_s20260925/best.pt",
+      "best_sha256": "ac10a38d1e59c352b713bc3bfe4221c72ef3dc7dac1e6ebeb8304660e94c1516",
+      "last_path": "formal_runs/PeMSD8_log_enc_asym_s20260925/last.pt",
+      "last_sha256": "1e5ccbdef1aa80b7574665fa2f685c592a4e38eeef37fe167530710be4948372"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 73,
+      "best_path": "formal_runs/PeMSD8_log_enc_asym_s20260926/best.pt",
+      "best_sha256": "d025d1f23ab12eec2af52d0fdf52654a46d0b1e3704ef68b2f4aa9cd35c58c26",
+      "last_path": "formal_runs/PeMSD8_log_enc_asym_s20260926/last.pt",
+      "last_sha256": "4d1bb93ac081adb9aaacd4c04c2cd1fcf79bed1d465a8948b86d7277f1a80c49"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 43,
+      "best_path": "formal_runs/PeMSD8_log_enc_asym_s20260927/best.pt",
+      "best_sha256": "df4f417df34bb7b86d18da763f33fe7087b9125ce67e41b0f68bdb774b6a9d88",
+      "last_path": "formal_runs/PeMSD8_log_enc_asym_s20260927/last.pt",
+      "last_sha256": "fe900908d2bef8dd22f2327b5f771a25e80743840d5bd6b5396c55a65ac643c7"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 138,
+      "best_path": "formal_runs/PeMSD8_log_enc_asym_s20260928/best.pt",
+      "best_sha256": "0142ed77f8cb79bdc49ff1f78a866e32fe6b0557a9ff466f7fb4009fec422510",
+      "last_path": "formal_runs/PeMSD8_log_enc_asym_s20260928/last.pt",
+      "last_sha256": "5e68b8765b1accec310f65699d8f57bf8575087c19452233fbe2e9e6b57a933e"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 72,
+      "best_path": "formal_runs/PeMSD8_enc_asym_s20260924/best.pt",
+      "best_sha256": "e9728c4b43ac9af6a211ff0a168a8df6073075aadd511c5eb77db842f7477a53",
+      "last_path": "formal_runs/PeMSD8_enc_asym_s20260924/last.pt",
+      "last_sha256": "c5a1785bb4dbbfdf1c2f7cd6d72d94be959e3129c7260bfaf5fa66e1abd4aac9"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 58,
+      "best_path": "formal_runs/PeMSD8_enc_asym_s20260925/best.pt",
+      "best_sha256": "f9766df7785ef11da135270f8e5aafae03ea0203c633c36553494009e01a3def",
+      "last_path": "formal_runs/PeMSD8_enc_asym_s20260925/last.pt",
+      "last_sha256": "f2c6a4da434792ffbc452a9653e73e93920fcb0926816669ce959add50d866c7"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 54,
+      "best_path": "formal_runs/PeMSD8_enc_asym_s20260926/best.pt",
+      "best_sha256": "d99ae78742a9ac2b87235819041f4f4aac85268480e983baedfbbbb7a5bc5cbe",
+      "last_path": "formal_runs/PeMSD8_enc_asym_s20260926/last.pt",
+      "last_sha256": "0d1a90cba97bce5d83f95b896bee4904fcd97decada47cabaedb434c2020faf7"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 82,
+      "best_path": "formal_runs/PeMSD8_enc_asym_s20260927/best.pt",
+      "best_sha256": "2bf1250b6141a5b24bdb7d088c5df2e983c811ffef7951a7f637c2085406f112",
+      "last_path": "formal_runs/PeMSD8_enc_asym_s20260927/last.pt",
+      "last_sha256": "58994c805410b134bd65eb18fe58de24aee013db34621bff513013d080be0192"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 42,
+      "best_path": "formal_runs/PeMSD8_enc_asym_s20260928/best.pt",
+      "best_sha256": "f1a272d193cc37a8422a677fcdcf9d63fa5d6e30da670945a12539c58c62c632",
+      "last_path": "formal_runs/PeMSD8_enc_asym_s20260928/last.pt",
+      "last_sha256": "6833a67540227b2c63c35ebc8d22653564c9ef6a945f52f3aab19258103442e2"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_h1",
+      "seed": 20260924,
+      "selected_epoch": 89,
+      "best_path": "formal_runs/PeMSD8_log_enc_h1_s20260924/best.pt",
+      "best_sha256": "d54ab3088fcc305aa3a11a40442ad101bb324cbdc160edaf682fb8bb2b851a5d",
+      "last_path": "formal_runs/PeMSD8_log_enc_h1_s20260924/last.pt",
+      "last_sha256": "f583f8b23300ba27d09a17c6b07d6b6212019ed1d7cb41515c472f1c4f751391"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_h1",
+      "seed": 20260925,
+      "selected_epoch": 53,
+      "best_path": "formal_runs/PeMSD8_log_enc_h1_s20260925/best.pt",
+      "best_sha256": "9de30e7462164133a0cfadc1c5f3c6972b5788e87bbe37bf9c5110d88494ab0d",
+      "last_path": "formal_runs/PeMSD8_log_enc_h1_s20260925/last.pt",
+      "last_sha256": "df59c200b4973141776f74c1f6def4ed96a8e32344e8059c98c6bc39c8ff0e2f"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_h1",
+      "seed": 20260926,
+      "selected_epoch": 64,
+      "best_path": "formal_runs/PeMSD8_log_enc_h1_s20260926/best.pt",
+      "best_sha256": "67b327263f034746aad8f02b0d7d469f9da07b83f85460d73091aa7f8778fb97",
+      "last_path": "formal_runs/PeMSD8_log_enc_h1_s20260926/last.pt",
+      "last_sha256": "27dffe5df6e1cc731874de147ac1ce8712148e3082e2f1bac9cf4e3a2ba4af6d"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_h1",
+      "seed": 20260927,
+      "selected_epoch": 66,
+      "best_path": "formal_runs/PeMSD8_log_enc_h1_s20260927/best.pt",
+      "best_sha256": "beb896e137f8184e64aa4ba725c23f09111cdf29855c5c010e7d1957732ffced",
+      "last_path": "formal_runs/PeMSD8_log_enc_h1_s20260927/last.pt",
+      "last_sha256": "79ca67395b0667aa5e30ec32026698f51faa957a3f3a2c07802e826e9a0b0013"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "log_enc_h1",
+      "seed": 20260928,
+      "selected_epoch": 127,
+      "best_path": "formal_runs/PeMSD8_log_enc_h1_s20260928/best.pt",
+      "best_sha256": "044e90471cad4eb488ee48724354b923a8c870cec0fbd767228e1253969f224d",
+      "last_path": "formal_runs/PeMSD8_log_enc_h1_s20260928/last.pt",
+      "last_sha256": "6fe59e60507c65afcfad651041bbeaa37026d67869acd93b81c36c5bdeffa099"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260924,
+      "selected_epoch": 64,
+      "best_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260924/best.pt",
+      "best_sha256": "9cce8b75e39b30fec5270698608d75d5ff1be0ddf211bb62c4f3592d8876014d",
+      "last_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260924/last.pt",
+      "last_sha256": "5288c56e3c6305db02991bdadf8973afa80017fe3a4a0bcd897a9a03809fd009"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260925,
+      "selected_epoch": 68,
+      "best_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260925/best.pt",
+      "best_sha256": "61d0f99465eb5c1de0e0c60c0071890523c23c64e390a6c4e58442de3c1278ca",
+      "last_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260925/last.pt",
+      "last_sha256": "0826be40369f91ba50cb7c477730ec3bf5d31cb6cff6f2436984b74e7a906311"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260926,
+      "selected_epoch": 69,
+      "best_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260926/best.pt",
+      "best_sha256": "54723295da5e3dc3e715e4ace3d9fadd94e3f0a2c6591527a0fb27388022de2a",
+      "last_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260926/last.pt",
+      "last_sha256": "4c66bb95fe04203aa64737e3665badad233ccd75f08c7219289c847063858d64"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260927,
+      "selected_epoch": 63,
+      "best_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260927/best.pt",
+      "best_sha256": "fc40190711478315495d2013a4d28fd51ee6c927b1c1641650874f1a1367ba5c",
+      "last_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260927/last.pt",
+      "last_sha256": "aeacd7283aed745989dc820094da6e1c9043a94b2090f4d341d1c2a0723ee6f1"
+    },
+    {
+      "dataset": "PeMSD8",
+      "variant": "mono_slopegate_asym",
+      "seed": 20260928,
+      "selected_epoch": 78,
+      "best_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260928/best.pt",
+      "best_sha256": "618e8e05f6d8dd71689fcc841b0567dbce7defd123faf2f7ffdfb32c23b37484",
+      "last_path": "formal_runs/PeMSD8_mono_slopegate_asym_s20260928/last.pt",
+      "last_sha256": "4d0b122802df4f6c9d1003a168698479a4bd5685919d77b8d4102c89bcab7798"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "stid",
+      "seed": 20260924,
+      "selected_epoch": 20,
+      "best_path": "formal_runs/Seattle-Loop_stid_s20260924/best.pt",
+      "best_sha256": "bcb778e6928dcbf2333758aeee98a17047ed04452462ebc3bf82b2c89c798895",
+      "last_path": "formal_runs/Seattle-Loop_stid_s20260924/last.pt",
+      "last_sha256": "0741120cbda11ce4aaeb87ac54832b2db819c87ace49c746dffda2a41ef15d66"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "stid",
+      "seed": 20260925,
+      "selected_epoch": 22,
+      "best_path": "formal_runs/Seattle-Loop_stid_s20260925/best.pt",
+      "best_sha256": "02d0c24d7a372d373a04325a1fd1f27ebc1738e0dade0cf325fd8cbac598099b",
+      "last_path": "formal_runs/Seattle-Loop_stid_s20260925/last.pt",
+      "last_sha256": "25e9b2210402fadd8145916da1c7e4bc9383554ca9274f2f9a815d8763f35c3f"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "stid",
+      "seed": 20260926,
+      "selected_epoch": 37,
+      "best_path": "formal_runs/Seattle-Loop_stid_s20260926/best.pt",
+      "best_sha256": "06a39f15ca23d55b62ded9aab858df52982e2c321f528402e3fc01bd3ee9a5c1",
+      "last_path": "formal_runs/Seattle-Loop_stid_s20260926/last.pt",
+      "last_sha256": "986f4eaf35d8efdfaabad84d6fa7ca572ae6bf20c93a5ad53b54bc93b9c53770"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "stid",
+      "seed": 20260927,
+      "selected_epoch": 35,
+      "best_path": "formal_runs/Seattle-Loop_stid_s20260927/best.pt",
+      "best_sha256": "fa68b0753110de35d96fd934ce979e5f9735e8b6d3811f0c2734b559e32e8c69",
+      "last_path": "formal_runs/Seattle-Loop_stid_s20260927/last.pt",
+      "last_sha256": "109428e5311cfa2c61914e4bbcca18e80512253f9ba6430ce4488b23ef89066b"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "stid",
+      "seed": 20260928,
+      "selected_epoch": 16,
+      "best_path": "formal_runs/Seattle-Loop_stid_s20260928/best.pt",
+      "best_sha256": "11dd6b7e16b5d23fe777d4b9004b9a690643a584ae9bd8a3c6f457d736b395ff",
+      "last_path": "formal_runs/Seattle-Loop_stid_s20260928/last.pt",
+      "last_sha256": "d8a6195f81325039ba17354fa4f1470303d08821200837bfec6fea0f78a5ef01"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "ac",
+      "seed": 20260924,
+      "selected_epoch": 20,
+      "best_path": "formal_runs/Seattle-Loop_ac_s20260924/best.pt",
+      "best_sha256": "b0a9435724ee26273b5a3eb41ca0d06730157192229501b66db637ade7a03764",
+      "last_path": "formal_runs/Seattle-Loop_ac_s20260924/last.pt",
+      "last_sha256": "e281611cd8bfd0a5a82accd6c14f593ac4c4a83bee9129a2bffce0eb0d6c8c6b"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "ac",
+      "seed": 20260925,
+      "selected_epoch": 21,
+      "best_path": "formal_runs/Seattle-Loop_ac_s20260925/best.pt",
+      "best_sha256": "8b7155619377a6151f4d8c468e9f5da1a050312768c8fb1f3d6474379c679367",
+      "last_path": "formal_runs/Seattle-Loop_ac_s20260925/last.pt",
+      "last_sha256": "81aeb305907b25ce33e00a24c00fca5160a44a2475c17bb5b6eccc14e369435f"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "ac",
+      "seed": 20260926,
+      "selected_epoch": 32,
+      "best_path": "formal_runs/Seattle-Loop_ac_s20260926/best.pt",
+      "best_sha256": "a2034e4dadc794cd75e94ca27b79985f7e0b68dfe77b022eb332706e316a0716",
+      "last_path": "formal_runs/Seattle-Loop_ac_s20260926/last.pt",
+      "last_sha256": "81a01b5989f872e2c015f8d5c593c9b7b27d4a8effff692e4cd22852b4b68d9d"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "ac",
+      "seed": 20260927,
+      "selected_epoch": 35,
+      "best_path": "formal_runs/Seattle-Loop_ac_s20260927/best.pt",
+      "best_sha256": "0799fdb86f11791528c7b8ff9d947cf21118f312930240a61f92aa72546d89d5",
+      "last_path": "formal_runs/Seattle-Loop_ac_s20260927/last.pt",
+      "last_sha256": "a2e44b14cdbc4ea80104a303c77b106646bd394c2d12d20325ed63d2d8742a21"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "ac",
+      "seed": 20260928,
+      "selected_epoch": 16,
+      "best_path": "formal_runs/Seattle-Loop_ac_s20260928/best.pt",
+      "best_sha256": "3917757ca7abc041507c153d3e037db371c8a4efad1e07bc373cfa7e36d76747",
+      "last_path": "formal_runs/Seattle-Loop_ac_s20260928/last.pt",
+      "last_sha256": "8e18184d6c2d54f5fb6c3808815afd96baf4649fdec1c7b3c6afd7f87bca65d1"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "hasc",
+      "seed": 20260924,
+      "selected_epoch": 20,
+      "best_path": "formal_runs/Seattle-Loop_hasc_s20260924/best.pt",
+      "best_sha256": "85a3209a4b9d47b1e094e14b1eb27e38047438f4f1f56ba8071c41c45431cb54",
+      "last_path": "formal_runs/Seattle-Loop_hasc_s20260924/last.pt",
+      "last_sha256": "5abd4f4c7ca0a205813f8f55cf86b25c280ecb0fbff738f0ab330839ab0b9b74"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "hasc",
+      "seed": 20260925,
+      "selected_epoch": 22,
+      "best_path": "formal_runs/Seattle-Loop_hasc_s20260925/best.pt",
+      "best_sha256": "767e6765b7f47a7dd81e5321ea14950732d02449cf77633d71a0b1a6799d9d4b",
+      "last_path": "formal_runs/Seattle-Loop_hasc_s20260925/last.pt",
+      "last_sha256": "2e0168e7d9ed3441417ea3514e1573c209d792ab37f5b3da562c2e774ad2511b"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "hasc",
+      "seed": 20260926,
+      "selected_epoch": 32,
+      "best_path": "formal_runs/Seattle-Loop_hasc_s20260926/best.pt",
+      "best_sha256": "cd48b5e7ff3b013d99eec72052c5c3e4755a063f556dc7eec971c470ef3b9100",
+      "last_path": "formal_runs/Seattle-Loop_hasc_s20260926/last.pt",
+      "last_sha256": "9e12c79b55d4fe61035c3e2726462422c98e5706c22374cb39132881140d2453"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "hasc",
+      "seed": 20260927,
+      "selected_epoch": 35,
+      "best_path": "formal_runs/Seattle-Loop_hasc_s20260927/best.pt",
+      "best_sha256": "f64f2965a104ebed82b5dacaf9a1e1ba8e65a2b44426cb04791c2e4c0a099ddd",
+      "last_path": "formal_runs/Seattle-Loop_hasc_s20260927/last.pt",
+      "last_sha256": "c9358cb78e720cdc5322bafc7acb04d5984c722d5cd88a9c79a7283b4ee4f41c"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "hasc",
+      "seed": 20260928,
+      "selected_epoch": 45,
+      "best_path": "formal_runs/Seattle-Loop_hasc_s20260928/best.pt",
+      "best_sha256": "8ab54c7a091fd847ee253301e2973dfeaa9e50638aee76b43d9ca1cfdd6a8f7f",
+      "last_path": "formal_runs/Seattle-Loop_hasc_s20260928/last.pt",
+      "last_sha256": "96655e3a6e4cf8ae0d9ff667089af87b013a1a0f8c055bb9d2e38e35f62a29cc"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "log_enc_asym",
+      "seed": 20260924,
+      "selected_epoch": 20,
+      "best_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260924/best.pt",
+      "best_sha256": "78080f65208e2c1be213865c58bbea4f665fd9e072e21a2a2d480de3bcf491d4",
+      "last_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260924/last.pt",
+      "last_sha256": "99cd17579dd271897cae2d7bef6bf142a61c473087eff8a73f6345851bb2dc61"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "log_enc_asym",
+      "seed": 20260925,
+      "selected_epoch": 21,
+      "best_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260925/best.pt",
+      "best_sha256": "d5e4883e798ad5c2fbafcf4feef2c84362078450ac5c8fd23902c69693314382",
+      "last_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260925/last.pt",
+      "last_sha256": "e5e794101e0df439a5c1a73b1df258617b35790c39e0509121beb5a6ad5480a3"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "log_enc_asym",
+      "seed": 20260926,
+      "selected_epoch": 22,
+      "best_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260926/best.pt",
+      "best_sha256": "b1eed8fae9c039f13469464393c2ee372295234176be28651e350eb0c778e1fe",
+      "last_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260926/last.pt",
+      "last_sha256": "1456ead7e9a937e5a0d995319b777524aa22235f3f5311cdfb3c17bf2b003a70"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "log_enc_asym",
+      "seed": 20260927,
+      "selected_epoch": 20,
+      "best_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260927/best.pt",
+      "best_sha256": "e2384c53f3f3fc711fdf17ad1c155957a1b239fb6d5e6d898e4d38171a03d0c3",
+      "last_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260927/last.pt",
+      "last_sha256": "862e195b8f70d4a353f2b0970f8d934eacd3f0c4676c8d2377b8effebea5aa66"
+    },
+    {
+      "dataset": "Seattle-Loop",
+      "variant": "log_enc_asym",
+      "seed": 20260928,
+      "selected_epoch": 16,
+      "best_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260928/best.pt",
+      "best_sha256": "faf56bb5eb093a54f66ac1a26a88cdcd84ddd570f2d6cf2f8d49edf695e7b0cb",
+      "last_path": "formal_runs/Seattle-Loop_log_enc_asym_s20260928/last.pt",
+      "last_sha256": "2887115444e635062dc3a14ce936be0266bea3605e4e55499fb324fe3cb5a34d"
+    }
+  ]
+}
