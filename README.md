@@ -1,6 +1,6 @@
 # TR-HASC
 
-Code and frozen checkpoints for **Tempered-Readout History-Anchored Scale Correction for Traffic Forecasting**, by Wenbiao Yang, Ming Xie, Zhiquan Liu, Wenli Shang, and Kewen Xia.
+Code and frozen checkpoints for **Tempered-Readout History-Anchored Scale Correction for Traffic Forecasting**, by Wenbiao Yang, Ming Xie, Zhiquan Liu, and Kewen Xia.
 
 TR-HASC combines a convex history anchor in physical units, a scale-decoupled LogE encoder, and an asymmetric multiplicative decoder. The released model is the `log_enc_asym` variant.
 
